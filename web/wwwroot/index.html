@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Concessionária</title>
+    <meta name="description" content="Estoque de carros, reservas, vendas e financiamento.">
+    <link rel="icon" href="icone.svg">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo">
+    <a class="marca" href="#estoque">Concessionária</a>
+    <nav aria-label="Principal">
+        <a href="#estoque">Estoque</a>
+        <a href="#vendas" data-entrou hidden>Vendas</a>
+        <a href="#clientes" data-entrou hidden>Clientes</a>
+        <a href="#painel" data-entrou hidden>Painel</a>
+    </nav>
+    <div id="conta"></div>
+</header>
+
+<!-- O JavaScript desenha cada tela aqui dentro -->
+<main id="tela"><p>Abrindo…</p></main>
+
+<!-- Uma janela só, usada por todos os formulários -->
+<dialog id="janela"></dialog>
+<div id="aviso" role="status"></div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
