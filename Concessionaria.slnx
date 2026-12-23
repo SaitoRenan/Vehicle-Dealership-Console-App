@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="web/Concessionaria.Web.csproj" />
+  <Project Path="testes/Concessionaria.Testes.csproj" />
+  <Project Path="console/Concessionaria-Fixed.csproj" />
+</Solution>
